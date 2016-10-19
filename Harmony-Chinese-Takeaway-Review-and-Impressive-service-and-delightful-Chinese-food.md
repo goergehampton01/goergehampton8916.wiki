@@ -1,0 +1,10 @@
+Positive reviews about Harmony Chinese Takeaway were not entirely surprising. Based on our experience on the takeaway restaurant, Harmony deserves all those kind of reviews. Their delicious and top quality Chinese foods made a lot of people love this place. It has no trendy street food pretensions as well as a grandiose menu with overblown prices. They remain one of those simple and humble restaurants across the street.
+
+But with their honest service, they have more to deliver than another Chinese takeaway. Some takeaway and their staff have this bored look on their face when we ordered some food but at Harmony, the atmosphere was very different because the staff was always smiling and they were so friendly. Some of our favorite at this takeaway restaurant were chicken and noodle soup, honey dew chicken wings, salt and garlic chips and egg fried rice. Harmony never disappointed us with their delicious food and because of it, we were eager to come back to this place every time we want some Chinese food.
+
+However, Harmony Chinese Takeaway also has some negative reviews about them. We consider it as normal because one place or restaurant can't satisfy the taste of everyone. But we think that most of them were carried away with the positive reviews and were already expecting a luxurious place and got disappointed when they saw how simple and humble the place was. Well, if that is your thing then look elsewhere. But Harmony doesn't fail customers when it comes to superior [service and food](https://onlineordergo.co.uk/harmony-chinese-southbourne).
+
+We were grateful to taste great Chinese foods in a simple town. I just want to add how tasty their C8 Ma Po Tofu was because it made my friend who never liked tofu before loved it after a few taste. She's been addicted to it since the day we ordered that specific food.
+
+The delivery at Harmony was prompt, unlike other takeaways. The menu has a good range of different Chinese foods. The food was also cooked perfectly and was always piping hot. Harmony Chinese Takeaway is truly worthy of all the compliments their customers have for them.
+
